@@ -22,6 +22,6 @@ python3 -B -m unittest discover -s tests
 ```
 # Screenshots
 
-![alt text](image-2.png)
+![alt text](image-1.png)
 ----
 ![alt text](image.png)
