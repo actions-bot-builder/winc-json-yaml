@@ -20,3 +20,8 @@ See the [plugin README](plugins/json-yaml/README.md) for configuration details a
 python3 -B scripts/validate.py
 python3 -B -m unittest discover -s tests
 ```
+# Screenshots
+
+![alt text](image-2.png)
+----
+![alt text](image.png)
