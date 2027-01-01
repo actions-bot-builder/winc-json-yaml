@@ -1,4 +1,8 @@
 {
   "plugin.name": "JSON & YAML",
-  "plugin.description": "Syntax and JSON Schema validation, formatting, completion and hover for JSON, JSONC and YAML files."
+  "plugin.description": "Syntax and JSON Schema validation, formatting, completion and hover for JSON, JSONC and YAML files.",
+  "requires.node": "Node.js is required to run the JSON and YAML language servers (22.13 or later for yaml-language-server 2.x).",
+  "requires.npm": "npm comes with Node.js and is used to install vscode-langservers-extracted and yaml-language-server.",
+  "command.installServers": "JSON & YAML: Install Language Servers",
+  "command.installServers.confirm": "Install vscode-langservers-extracted and yaml-language-server globally using npm?"
 }

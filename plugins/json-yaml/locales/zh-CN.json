@@ -1,4 +1,8 @@
 {
   "plugin.name": "JSON 与 YAML",
-  "plugin.description": "为 JSON、JSONC 和 YAML 文件提供语法与 JSON Schema 校验、格式化、补全与悬停提示。"
+  "plugin.description": "为 JSON、JSONC 和 YAML 文件提供语法与 JSON Schema 校验、格式化、补全与悬停提示。",
+  "requires.node": "运行 JSON 和 YAML 语言服务器需要 Node.js（yaml-language-server 2.x 需要 22.13 或更高版本）。",
+  "requires.npm": "npm 随 Node.js 一起提供，用于安装 vscode-langservers-extracted 和 yaml-language-server。",
+  "command.installServers": "JSON 与 YAML：安装语言服务器",
+  "command.installServers.confirm": "使用 npm 全局安装 vscode-langservers-extracted 和 yaml-language-server？"
 }
